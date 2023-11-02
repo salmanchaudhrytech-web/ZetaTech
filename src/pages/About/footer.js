@@ -57,7 +57,7 @@ const footer = ()=>{
                                     <div className="footer__widget-4">
                                         <h2 className="project-title">Have a project in your mind?</h2>
                                         <div className="btn_wrapper">
-                                            <a href="contact.html"
+                                            <a href="http://localhost:3000/contact"
                                                className="wc-btn-primary btn-hover btn-item"><span></span> contact us <i
                                                 className="fa-solid fa-arrow-right"></i></a>
                                         </div>
@@ -66,7 +66,7 @@ const footer = ()=>{
                                     </div>
 
                                     <div className="footer__copyright">
-                                        <p>© 2022 - 2025 | Alrights reserved by <a href="https://dev.wealcoder.com/" target="_blank">Wealcoder</a>
+                                        <p>© 2022 - 2025 | Alrights reserved by <a href="http://localhost:3000/contact" target="_blank">Wealcoder</a>
                                         </p>
                                     </div>
 
